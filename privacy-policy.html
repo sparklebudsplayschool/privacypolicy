@@ -1,0 +1,636 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Privacy Policy for Sparkle Buds Playschool">
+    <title>Privacy Policy - Sparkle Buds Playschool</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --bg: #f4f6f8;
+            --surface: #ffffff;
+            --surface-soft: #fbfcfd;
+            --border: #dde3ea;
+            --border-strong: #c9d2dc;
+            --text: #1f2933;
+            --muted: #52606d;
+            --heading: #15202b;
+            --accent: #12324a;
+            --accent-soft: #edf2f7;
+            --shadow: 0 18px 45px rgba(17, 24, 39, 0.08);
+            --shadow-soft: 0 8px 24px rgba(17, 24, 39, 0.05);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+            line-height: 1.75;
+            color: var(--text);
+            background:
+                radial-gradient(circle at top, rgba(18, 50, 74, 0.05), transparent 35%),
+                linear-gradient(180deg, #ffffff 0%, var(--bg) 100%);
+            min-height: 100vh;
+        }
+
+        header {
+            background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
+            border-bottom: 1px solid var(--border);
+            padding: 4.5rem 1rem 3.5rem;
+            text-align: center;
+            color: var(--heading);
+        }
+
+        .header-content {
+            position: relative;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .header-eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.45rem 0.85rem;
+            border: 1px solid var(--border);
+            border-radius: 999px;
+            background: var(--surface);
+            color: var(--muted);
+            font-size: 0.86rem;
+            font-weight: 600;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            margin-bottom: 1rem;
+        }
+
+        header h1 {
+            font-size: clamp(2.1rem, 5vw, 3.6rem);
+            font-weight: 700;
+            letter-spacing: -0.04em;
+            margin-bottom: 0.75rem;
+            color: var(--heading);
+        }
+
+        header .school-name {
+            font-size: 1.15rem;
+            font-weight: 600;
+            color: var(--muted);
+            margin-bottom: 1.25rem;
+        }
+
+        .effective-date {
+            font-size: 0.98rem;
+            color: var(--accent);
+            background: var(--surface);
+            padding: 0.75rem 1.1rem;
+            display: inline-block;
+            border-radius: 999px;
+            border: 1px solid var(--border);
+            box-shadow: var(--shadow-soft);
+        }
+
+        .toc-container,
+        .container {
+            max-width: 980px;
+            margin: 1.75rem auto;
+            padding: 0 1rem;
+        }
+
+        .toc-container {
+            margin-top: -1.4rem;
+        }
+
+        .toc-panel,
+        .container > .content {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 20px;
+            box-shadow: var(--shadow);
+            overflow: hidden;
+        }
+
+        .toc-title {
+            padding: 1.25rem 1.5rem;
+            border-bottom: 1px solid var(--border);
+            background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
+            color: var(--heading);
+            font-size: 1.05rem;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+
+        .toc-title i,
+        h2 i,
+        h3::before,
+        .contact-detail i {
+            color: var(--accent);
+        }
+
+        .toc-content {
+            padding: 1.25rem;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 0.9rem;
+        }
+
+        .toc-item {
+            padding: 0.95rem 1rem;
+            background: var(--surface-soft);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            cursor: pointer;
+            transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+            font-size: 0.95rem;
+            font-weight: 500;
+            color: var(--text);
+        }
+
+        .toc-item:hover {
+            transform: translateY(-2px);
+            border-color: var(--border-strong);
+            box-shadow: var(--shadow-soft);
+        }
+
+        .content {
+            padding: 3rem 2rem;
+        }
+
+        .introduction {
+            background: linear-gradient(180deg, #fbfcfd 0%, #f5f8fb 100%);
+            padding: 1.5rem 1.6rem;
+            border-radius: 18px;
+            margin-bottom: 2.5rem;
+            border: 1px solid var(--border);
+            border-left: 4px solid var(--accent);
+        }
+
+        .introduction p {
+            margin-bottom: 0;
+            line-height: 1.8;
+            font-size: 1.03rem;
+            color: var(--text);
+        }
+
+        section {
+            margin-bottom: 2.5rem;
+            padding: 1.25rem 0 0;
+            border-top: 1px solid #e8edf2;
+            animation: fadeInUp 0.45s ease-out;
+            animation-fill-mode: both;
+        }
+
+        section:first-of-type {
+            border-top: 0;
+            padding-top: 0;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(10px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        section:nth-of-type(1) { animation-delay: 0.05s; }
+        section:nth-of-type(2) { animation-delay: 0.1s; }
+        section:nth-of-type(3) { animation-delay: 0.15s; }
+
+        h2 {
+            color: var(--heading);
+            font-size: 1.45rem;
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 0.85rem;
+            padding-bottom: 0.85rem;
+            border-bottom: 1px solid var(--border);
+            letter-spacing: -0.02em;
+        }
+
+        h2 i {
+            font-size: 1.05rem;
+            width: 1.35rem;
+            text-align: center;
+        }
+
+        h3 {
+            color: var(--heading);
+            font-size: 1.08rem;
+            margin-top: 1.25rem;
+            margin-bottom: 0.75rem;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            gap: 0.55rem;
+        }
+
+        h3::before {
+            content: '•';
+            font-size: 1.4rem;
+            line-height: 1;
+        }
+
+        p {
+            margin-bottom: 1rem;
+            color: var(--text);
+            line-height: 1.8;
+        }
+
+        ul, ol {
+            margin-left: 1.4rem;
+            margin-bottom: 1.25rem;
+        }
+
+        li {
+            margin-bottom: 0.8rem;
+            line-height: 1.8;
+            color: var(--text);
+            padding-left: 0.2rem;
+        }
+
+        li::marker {
+            color: var(--accent);
+            font-weight: 700;
+        }
+
+        .nested-list {
+            background: var(--surface-soft);
+            padding: 1.2rem 1.25rem;
+            border-radius: 16px;
+            margin: 1rem 0 1.25rem;
+            border: 1px solid var(--border);
+        }
+
+        .nested-list ul {
+            margin-left: 1.2rem;
+        }
+
+        .nested-list li {
+            margin-bottom: 0.7rem;
+        }
+
+        .contact-section {
+            background: linear-gradient(180deg, #ffffff 0%, #f7fafc 100%);
+            border: 1px solid var(--border);
+            border-radius: 18px;
+            padding: 2rem 1.5rem;
+            margin-top: 2.5rem;
+            box-shadow: var(--shadow-soft);
+        }
+
+        .contact-section h2 {
+            margin-bottom: 0.85rem;
+        }
+
+        .contact-intro {
+            margin-bottom: 1.5rem;
+            font-size: 1rem;
+            color: var(--muted);
+        }
+
+        .contact-info {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+
+        .contact-detail {
+            background: var(--surface);
+            padding: 1.25rem;
+            border-radius: 16px;
+            border: 1px solid var(--border);
+            transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+            text-align: left;
+        }
+
+        .contact-detail:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-soft);
+            border-color: var(--border-strong);
+        }
+
+        .contact-detail strong {
+            display: block;
+            margin-bottom: 0.6rem;
+            font-size: 1rem;
+            font-weight: 700;
+            color: var(--heading);
+        }
+
+        .contact-detail i {
+            display: block;
+            font-size: 1.15rem;
+            margin-bottom: 0.65rem;
+        }
+
+        .contact-detail span {
+            display: block;
+            font-size: 0.95rem;
+            line-height: 1.65;
+            color: var(--text);
+        }
+
+        .contact-detail a {
+            color: var(--accent);
+            text-decoration: none;
+            font-weight: 600;
+            border-bottom: 1px solid rgba(18, 50, 74, 0.35);
+            transition: border-color 0.2s ease, color 0.2s ease;
+        }
+
+        .contact-detail a:hover {
+            color: #0d2233;
+            border-color: rgba(13, 34, 51, 0.7);
+        }
+
+        footer {
+            background: #ffffff;
+            padding: 2rem 1rem 2.25rem;
+            text-align: center;
+            color: var(--muted);
+            border-top: 1px solid var(--border);
+            margin-top: 2rem;
+        }
+
+        footer p {
+            margin-bottom: 0.45rem;
+            color: var(--muted);
+        }
+
+        .last-updated {
+            font-size: 0.9rem;
+            color: #6b7280;
+        }
+
+        a {
+            color: var(--accent);
+            text-decoration: none;
+            transition: color 0.2s ease;
+        }
+
+        a:hover {
+            color: #0d2233;
+            text-decoration: underline;
+        }
+
+        strong {
+            color: var(--heading);
+            font-weight: 700;
+        }
+
+        @media (max-width: 768px) {
+            header {
+                padding: 3.25rem 1rem 2.5rem;
+            }
+
+            header .school-name {
+                font-size: 1.02rem;
+            }
+
+            .toc-container,
+            .container {
+                margin: 1rem auto;
+                padding: 0 0.75rem;
+            }
+
+            .toc-container {
+                margin-top: -0.75rem;
+            }
+
+            .content {
+                padding: 1.5rem 1.1rem;
+            }
+
+            h2 {
+                font-size: 1.2rem;
+            }
+
+            h3 {
+                font-size: 1rem;
+            }
+
+            .toc-content {
+                grid-template-columns: 1fr;
+            }
+
+            .contact-info {
+                grid-template-columns: 1fr;
+            }
+
+            .contact-section {
+                padding: 1.4rem 1rem;
+            }
+        }
+
+        @media print {
+            body {
+                background: white;
+            }
+
+            header {
+                page-break-after: avoid;
+            }
+
+            section {
+                page-break-inside: avoid;
+            }
+
+            .toc-container {
+                display: none;
+            }
+
+            .toc-panel,
+            .container > .content,
+            .contact-section,
+            .introduction {
+                box-shadow: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <div class="header-eyebrow">Privacy Notice</div>
+            <h1>Privacy Policy</h1>
+            <div class="school-name">Sparkle Buds Playschool</div>
+            <p class="effective-date">Effective Date: April 27, 2026</p>
+        </div>
+    </header>
+
+    <div class="toc-container">
+        <div class="toc-panel">
+            <div class="toc-title">
+                <i class="fas fa-list-check"></i>
+                Quick Navigation
+            </div>
+            <div class="toc-content">
+                <div class="toc-item">Information We Collect</div>
+                <div class="toc-item">Purpose of Data Collection</div>
+                <div class="toc-item">Legal Basis and Consent</div>
+                <div class="toc-item">Data Security</div>
+                <div class="toc-item">Children's Privacy</div>
+                <div class="toc-item">Sharing & Disclosure</div>
+                <div class="toc-item">Cookies & Tracking</div>
+                <div class="toc-item">Third-Party Links</div>
+                <div class="toc-item">Data Retention</div>
+                <div class="toc-item">User Rights</div>
+                <div class="toc-item">Policy Changes</div>
+                <div class="toc-item">Contact Us</div>
+            </div>
+        </div>
+
+    <div class="container">
+        <div class="content">
+            <div class="introduction">
+                <p><strong>Sparkle Buds Playschool</strong> ("we," "our," or "us") is committed to safeguarding the privacy of children, parents, guardians, and all users who interact with our website and services. This Privacy Policy outlines how we collect, use, disclose, and protect personal information.</p>
+            </div>
+
+            <section>
+                <h2><i class="fas fa-database"></i> Information We Collect</h2>
+                <p>We may collect the following categories of information:</p>
+
+                <h3>Personal Information</h3>
+                <ul class="nested-list">
+                    <li>Child's name, date of birth, age, and relevant academic details</li>
+                    <li>Parent or guardian's name, contact number, email address, and residential address</li>
+                    <li>Emergency contact details</li>
+                </ul>
+
+                <h3>Information Provided Through Forms</h3>
+                <ul class="nested-list">
+                    <li>Details submitted via admission forms, inquiry forms, or contact forms</li>
+                    <li>Feedback, queries, or communication records</li>
+                </ul>
+
+                <h3>Technical and Usage Data</h3>
+                <ul class="nested-list">
+                    <li>IP address</li>
+                    <li>Browser type, device information, and operating system</li>
+                    <li>Website usage data, including pages visited and time spent</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2><i class="fas fa-target"></i> Purpose of Data Collection</h2>
+                <p>The information collected is used for the following purposes:</p>
+                <ul>
+                    <li>Processing admissions and maintaining student records</li>
+                    <li>Communicating with parents or guardians regarding academic activities, events, and updates</li>
+                    <li>Ensuring the safety, security, and well-being of children</li>
+                    <li>Responding to inquiries and providing support</li>
+                    <li>Improving website functionality and user experience</li>
+                    <li>Complying with applicable legal and regulatory requirements</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2><i class="fas fa-scale-balanced"></i> Legal Basis and Consent</h2>
+                <p>We collect and process personal information only with the consent of parents or legal guardians, particularly when it relates to children. By providing information through our website or forms, you consent to the collection and use of your information in accordance with this policy.</p>
+            </section>
+
+            <section>
+                <h2><i class="fas fa-shield"></i> Data Security</h2>
+                <p>We implement appropriate technical and organizational measures to protect personal information from unauthorized access, misuse, loss, or disclosure. These measures include:</p>
+                <ul class="nested-list">
+                    <li>Secure storage systems</li>
+                    <li>Restricted access to authorized personnel</li>
+                    <li>Use of reasonable security practices and procedures</li>
+                </ul>
+                <p><strong>⚠️ Disclaimer:</strong> Despite our efforts, no method of data transmission over the internet is completely secure, and we cannot guarantee absolute security.</p>
+            </section>
+
+            <section>
+                <h2><i class="fas fa-child"></i> Children's Privacy</h2>
+                <p>Protecting children's privacy is of utmost importance to us. We adhere to the following principles:</p>
+                <ul class="nested-list">
+                    <li>Personal information of children is collected only with parental or guardian consent</li>
+                    <li>Only necessary and relevant information is collected</li>
+                    <li>Parents or guardians may request access to, correction of, or deletion of their child's information at any time</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2><i class="fas fa-share-nodes"></i> Sharing and Disclosure of Information</h2>
+                <p>We do not sell, trade, or rent personal information to third parties. Information may be disclosed only under the following circumstances:</p>
+                <ul class="nested-list">
+                    <li>When required by law or legal process</li>
+                    <li>To protect the safety and rights of students, staff, or others</li>
+                    <li>For internal administrative or operational purposes within the institution</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2><i class="fas fa-cookie"></i> Cookies and Tracking Technologies</h2>
+                <p>Our website may use cookies and similar technologies to enhance user experience and analyze website traffic. Users may choose to disable cookies through their browser settings; however, certain features of the website may not function properly as a result.</p>
+            </section>
+
+            <section>
+                <h2><i class="fas fa-link"></i> Third-Party Links and Services</h2>
+                <p>Our website may contain links to third-party websites or services. Sparkle Buds Playschool is not responsible for the privacy practices or content of such external websites. Users are encouraged to review the privacy policies of those third parties.</p>
+            </section>
+
+            <section>
+                <h2><i class="fas fa-hourglass-end"></i> Data Retention</h2>
+                <p>We retain personal information only for as long as necessary to fulfill the purposes outlined in this policy or as required by applicable laws and regulations.</p>
+            </section>
+
+            <section>
+                <h2><i class="fas fa-user-check"></i> User Rights</h2>
+                <p>Parents and guardians have the right to:</p>
+                <ul class="nested-list">
+                    <li>Access the personal information we hold about them or their child</li>
+                    <li>Request correction or updates to inaccurate information</li>
+                    <li>Request deletion of personal data, subject to legal obligations</li>
+                    <li>Withdraw consent where applicable</li>
+                </ul>
+                <p>Requests can be made using the contact details provided below.</p>
+            </section>
+
+            <section>
+                <h2><i class="fas fa-file-pen"></i> Changes to This Privacy Policy</h2>
+                <p>We reserve the right to update or modify this Privacy Policy at any time. Any changes will be posted on this page with an updated effective date. Continued use of our website after such changes constitutes acceptance of the revised policy.</p>
+            </section>
+
+            <section class="contact-section">
+                <h2><i class="fas fa-envelope"></i> Contact Information</h2>
+                <div class="contact-intro">For any questions, concerns, or requests regarding this Privacy Policy, please contact us:</div>
+                <div class="contact-info">
+                    <div class="contact-detail">
+                        <i class="fas fa-map-location-dot"></i>
+                        <strong>Address</strong>
+                        <span>NO 17/12 KRISHNA NAGAR<br>ZTH STREET, WEST TAMBARAM<br>CHENNAI, PIN: 600045<br>TAMIL NADU, INDIA</span>
+                    </div>
+                    <div class="contact-detail">
+                        <i class="fas fa-envelope"></i>
+                        <strong>Email</strong>
+                        <span><a href="mailto:sparklebudsplayschool@gmail.com">sparklebudsplayschool@gmail.com</a></span>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Sparkle Buds Playschool. All rights reserved.</p>
+        <p class="last-updated">Last Updated: April 27, 2026 | Privacy & Compliance Certified</p>
+    </footer>
+</body>
+</html>
